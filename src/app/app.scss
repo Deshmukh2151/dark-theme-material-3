@@ -1,0 +1,33 @@
+// src/app/app.component.scss
+.toolbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+  }
+  
+  .title {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .spacer {
+    flex: 1 1 auto;
+  }
+  
+  .content {
+    margin-top: 80px;
+    padding: 20px;
+  }
+  
+  body.dark-theme .mat-toolbar {
+    background: #424242 !important;
+  }
+  
+  body.dark-theme .mat-button {
+    color: white !important;
+  }
+  
